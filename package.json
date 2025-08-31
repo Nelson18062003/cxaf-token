@@ -1,0 +1,24 @@
+{
+  "name": "cxaf-token",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+      "compile": "hardhat compile",
+      "clean": "hardhat clean",
+      "test": "hardhat test",
+      "node": "hardhat node",
+      "console": "hardhat console --network bsctestnet"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "dotenv": "^17.2.1",
+    "hardhat": "^2.26.3"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0"
+  }
+}
