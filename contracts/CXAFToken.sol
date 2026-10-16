@@ -1,6 +1,5 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.28;
-Backend
 /**
  * cXAF Stablecoin (MVP)
  * - ERC20 with 6 decimals (1 cXAF == 1 XAF == 1e6 base units)
